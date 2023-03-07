@@ -18,4 +18,9 @@ The srsRAN Project was created and is maintained by Software Radio Systems (SRS)
 
 Through the license agreements, we ask you to grant us permission to use your contributions within srsRAN and to continue to provide srsRAN under open-source and commercial licenses and within proprietary products. As we do not ask for copyright assignment, you retain complete ownership of your contributions and have the same rights to use or license those contributions which you would have had without entering into a license agreement.
 
+
+### 4. If I do not own the copyright in the entire work of authorship?
+
+If you do not own the copyright in the entire work of authorship, you can only contribute the work if the third-party works have been submitted separately by the upsream owner or under the upstream license.
+
 If you have any questions about srsRAN licensing and contributions, please contact us at licensing@srs.io
