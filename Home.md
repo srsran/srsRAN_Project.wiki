@@ -1,1 +1,1 @@
-* [srsLTE Licensing and Contributions](Licensing-and-contributions)
+* [srsRAN Project Licensing and Contributions](Licensing-and-contributions)
